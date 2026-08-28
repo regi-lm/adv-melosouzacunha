@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# SITE_URL no build adiciona a URL real do sitemap.
